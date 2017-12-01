@@ -1,14 +1,13 @@
-\section{Instalación de Arch Linux, GNU Radio y GWN}
+Instalación de Arch Linux, GNU Radio y GWN en una tarjeta SD para usar en un Raspberry Pi 3.
 
-% (escribir una intro. Guía oficial de Arch Linux ARM para Raspberry Pi 3 https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3)\\
+La guía oficial de Arch Linux ARM para Raspberry Pi 3 se encuentra en: https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3
 
 Para comenzar, se debe contar con una computadora con lector de tarjetas SD. Se recomienda usar alguna distribución de Linux como sistema operativo para trabajar sobre la tarjeta SD, o en su defecto, instalar un emulador de terminal Linux (para el caso de Windows, el emulador más conocido es Cygwin https://www.cygwin.com/).\\
 
-\begin{enumerate}
-\item Insertar la tarjeta SD en el lector de la computadora. Verificar el nombre con el que es reconocida la tarjeta. De aquí en más, se la mencionará como sdX.
-\item La partición de la tarjeta SD se realiza usando el software fdisk. Para iniciar la partición, ejecutar el siguiente comando:
+*Insertar la tarjeta SD en el lector de la computadora. Verificar el nombre con el que es reconocida la tarjeta. De aquí en más, se la mencionará como sdX.
+*La partición de la tarjeta SD se realiza usando el software fdisk. Para iniciar la partición, ejecutar el siguiente comando:
 {\ttfamily fdisk /dev/sdX}
-\item En el prompt de fdisk, eliminar las particiones existentes y crear una nueva:
+*En el prompt de fdisk, eliminar las particiones existentes y crear una nueva:
 
 \begin{enumerate}
 \item Tipear {\ttfamily o}. Con esto se borrarán todas las particiones existentes en la tarjeta.
