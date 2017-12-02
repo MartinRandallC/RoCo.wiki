@@ -4,11 +4,13 @@ A continuación el script utilizado para las pruebas realizadas en octave sobre 
 
 Lo más sustancial del script se ejecuta en un código, read_complex_binary.m que se encuentra en https://github.com/gnuradio/gnuradio/blob/master/gr-utils/octave/read_complex_binary.m .
 
+Hay que tener cuidado con que los archivos generados por el File Sink en GNU Radio pueden ser muy grandes, y puede trancarse la PC corriendo los siguientes comandos. Se recomienda en todo caso correr el primero, y luego seleccionar del vector v las muestras que se desean analizar.
+
 Luego ejecutar en octave:
 
 >> v=read_complex_binary('output.dat');
 
-Deja en el vector v las muestras complejas recibidas.
+(Deja en el vector v las muestras complejas recibidas.)
 
 >> plot(abs(v));
 
