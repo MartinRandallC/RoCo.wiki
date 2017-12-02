@@ -8,7 +8,7 @@ Luego de correr el .grc (o top_block.py correspondiente), se debe ejecutar la se
 
 Luego se debe escribir la dirección destino en un string sin espacios, luego un espacio, y luego el mensaje:
 
-<You> DireccionDestino Mensaje
+> -You- DireccionDestino Mensaje
 
 Si se desea medir la QoS (medida como tasa de éxitos en 100 intentos) entre dos nodos, se debe modificar el archivo chat_client.py, quitando el % en la linea:
 
