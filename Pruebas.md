@@ -23,3 +23,9 @@ Grafica la constelación recibida.
 Para graficar únicamente un pulso, de estar recibiendo pulsos, deben seleccionarse las muestras que ocupa (del vector v).
 
 **Pruebas de la inteligencia del sistema**
+
+En la carpeta [Pruebas](https://github.com/MartinRandallC/RoCo/tree/master/Pruebas) se encuentran los códigos utilizados para debugguear la lógica del sistema completo. Estos consisten en una modificación de los códigos originales, sustituyendo la obtención real de las variables de control (QoS y posición de los robots), por ingreso manual de las mismas desde terminal. De esta forma, se pueden emular todas las situaciones posibles, verificando que la salida sea la esperada en cada caso. 
+
+Dado que se pretende validar únicamente la lógica del sistema, se eliminan tanto el canal inalámbrico (por uno simulado) así como los robots (sustituyendo el intercambio de información entre Arduino y Raspberry Pi por mensajes ingresados desde terminal).
+
+Para testear el sistema, se deben correr simultáneamente todos los programas contenidos en la carpeta, dentro de una misma PC.
