@@ -7,4 +7,4 @@ En las restantes páginas se encuentran:
 * Códigos para la [realización de pruebas y simulaciones](pruebas).
 * Guías o consejos prácticos para la [instalación](instalacion) de software utilizado.
 
-La documentación del proyecto se encuentra disponible en ..... .
+La documentación del proyecto se encuentra disponible en https://iie.fing.edu.uy/publicaciones/2017/BGR17/BGR17.pdf.
